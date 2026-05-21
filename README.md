@@ -169,6 +169,13 @@ Place `welogo.png` in `frontend/public/`
 - Helmet.js for HTTP headers
 - CORS configured for frontend origin only
 
+
+
+## Updates Made
+- Improved responsiveness
+- Mobile optimization
+- UI fixes
+
 ---
 
 Built with ❤️ by the WeIntern Team
